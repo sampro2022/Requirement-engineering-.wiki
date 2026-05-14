@@ -2,11 +2,11 @@
 
 • Functional Requirements (FR)
          
-> > FR-01: The system shall allow students to log in using their student credentials. 
-> > FR-02: The system shall allow lecturers to upload course materials. 
-> > FR-03: The system shall allow students to submit assignments online. 
-> > FR-04: The system shall display grades to students after lecturer approval. 
-> > FR-05: The system shall allow administrators to manage user accounts.
+### > > FR-01: The system shall allow students to log in using their student credentials. 
+### > > FR-02: The system shall allow lecturers to upload course materials. 
+### > > FR-03: The system shall allow students to submit assignments online. 
+### > > FR-04: The system shall display grades to students after lecturer approval. 
+### > > FR-05: The system shall allow administrators to manage user accounts.
 
 
 • Non-Functional Requirements (NFR)
