@@ -2,13 +2,11 @@
 
 • Functional Requirements (FR)
          
-- FR01: The system shall allow users to create an account and log in
-- FR02: The system shall display a list of restaurants
-- FR03: The system shall allow users to view menus
-- FR04: The system shall allow users to add items to the cart
-- FR05: The system shall allow users to place orders
-- FR06: The system shall allow users to track order status
-- FR07: The system shall allow the admin to manage restaurant listings
+FR-01: The system shall allow students to log in using their student credentials. 
+FR-02: The system shall allow lecturers to upload course materials. 
+FR-03: The system shall allow students to submit assignments online. 
+FR-04: The system shall display grades to students after lecturer approval. 
+FR-05: The system shall allow administrators to manage user accounts.
 
 • Non-Functional Requirements (NFR)
 - NFR01: The system shall load pages within 3 seconds
